@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="650" viewBox="0 0 980 650">
+  <rect width="980" height="650" fill="#101820"/>
+  <rect x="20" y="20" width="940" height="610" rx="10" fill="#192630" stroke="#344955"/>
+  <circle cx="48" cy="48" r="6" fill="#EF4444"/>
+  <circle cx="68" cy="48" r="6" fill="#F59E0B"/>
+  <circle cx="88" cy="48" r="6" fill="#10B981"/>
+  <text x="114" y="53" fill="#F3F4F6" font-family="Consolas, monospace" font-size="17" font-weight="700">Yazılım Ekibi E-posta Asistanı (llama3.1:latest)</text>
+  <rect x="44" y="72" width="892" height="1" fill="#344955"/>
+  <text x="44" y="108" fill="#93C5FD" font-family="Consolas, monospace" font-size="15">Sen: E-003 CI hatasını geçmiş çözüme göre analiz et, taslak hazırla.</text>
+  <text x="44" y="151" fill="#86EFAC" font-family="Consolas, monospace" font-size="14">[Supervisor] isteği yönlendiriyor</text>
+  <text x="44" y="176" fill="#86EFAC" font-family="Consolas, monospace" font-size="14">[Supervisor] araç: analyze_email</text>
+  <text x="44" y="201" fill="#FDE68A" font-family="Consolas, monospace" font-size="14">  [Triage] sınıflandırıyor</text>
+  <text x="44" y="226" fill="#FDE68A" font-family="Consolas, monospace" font-size="14">  [Triage/Taslak Agent'ı] çalışıyor</text>
+  <text x="44" y="251" fill="#93C5FD" font-family="Consolas, monospace" font-size="14">  Kanıt: E-002 + memory/ci-pipeline.md</text>
+  <rect x="44" y="275" width="892" height="1" fill="#344955"/>
+  <text x="44" y="308" fill="#F3F4F6" font-family="Consolas, monospace" font-size="14">Kategori: CI bağımlılık hatası</text>
+  <text x="44" y="334" fill="#F3F4F6" font-family="Consolas, monospace" font-size="14">Öncelik: Yüksek  |  Önerilen ekip: Platform</text>
+  <text x="44" y="360" fill="#F3F4F6" font-family="Consolas, monospace" font-size="14">Özet: GitHub Actions pytest_mock modülünü bulamıyor.</text>
+  <text x="44" y="386" fill="#F3F4F6" font-family="Consolas, monospace" font-size="14">Öneri: Python imajını sabitle, pytest-mock bağımlılığını ekle.</text>
+  <text x="44" y="410" fill="#93C5FD" font-family="Consolas, monospace" font-size="14">Kaynak: E-002 — Çözüldü: CI test bağımlılığı</text>
+  <text x="44" y="447" fill="#E5E7EB" font-family="Consolas, monospace" font-size="14" font-weight="700">Gönderilmeyen taslak:</text>
+  <text x="44" y="474" fill="#D8B4FE" font-family="Consolas, monospace" font-size="14">Merhaba Cem,</text>
+  <text x="44" y="500" fill="#D8B4FE" font-family="Consolas, monospace" font-size="14">Benzer CI hatasında pytest-mock bağımlılığı eklenmiş ve imaj</text>
+  <text x="44" y="524" fill="#D8B4FE" font-family="Consolas, monospace" font-size="14">yeniden oluşturulmuştu. Bu adımları branch'inde kontrol edebilir misin?</text>
+  <text x="44" y="554" fill="#D8B4FE" font-family="Consolas, monospace" font-size="14">İyi çalışmalar, Yazılım Ekibi</text>
+  <text x="44" y="600" fill="#9CA3AF" font-family="Consolas, monospace" font-size="13">Temsili önizleme | Sentetik e-postalar | Taslak gönderilmez</text>
+</svg>
